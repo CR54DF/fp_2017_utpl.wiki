@@ -1,7 +1,7 @@
 # encontrar el promedio 
-int calificación-1
-int calificación-2
-int promedio
+* int calificación-1
+* int calificación-2
+* int promedio
 
 ingrese la calificación_1
 
