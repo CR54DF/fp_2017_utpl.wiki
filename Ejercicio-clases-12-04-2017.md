@@ -1,4 +1,4 @@
-encontrar el promedio 
+# encontrar el promedio 
 int calificación-1
 int calificación-2
 int promedio
