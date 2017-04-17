@@ -23,10 +23,10 @@ Lo primero que vemos es el símbolo =, lo cual esta asignando un valor a la vari
 
 A continuacion  el siguiente ejemplo para dar mas claridad:
 
-int edad;
-Scanner teclado = new Scanner(System.in);
-System.out.println(“Que edad tienes”);
-edad = teclado.nextInt();
+* int edad;
+* Scanner teclado = new Scanner(System.in);
+* System.out.println(“Que edad tienes”);
+* edad = teclado.nextInt();
 
 Veamos paso a paso que es lo que significa cada linea:
 
@@ -40,6 +40,5 @@ System.out.println(“Cual es tu edad”); :
 Estamos usando el metodo println para preguntar al usuario por su edad.
 
 edad = teclado.nextInt(); :
-Estamos usando la variable teclado para obtener la informacion del usuario, luego convertimos los bytes en int con el metodo nextInt, y por ultimo estamos pasando el valor int a la variable edad
+Estamos usando la variable teclado para obtener la informacion del usuario, luego convertimos los bytes en int con el metodo nextInt, y por ultimo estamos pasando el valor int a la variable edad.
 
-Existen varios metodos de la clase Scanner para convertir bytes en valores que sean mas utiles. Siguiente voy a mostrar una lista de los metodos mas comunes de la clase Scanner para convertir bytes en otros valores.
